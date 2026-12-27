@@ -1,5 +1,5 @@
 # Crédits
 
-- Dessins de la devanture et icône : dessinés en SVG pour ce site, avec Claude.
-- Image d'exemple : Toilettage Pépite, commerce inventé, page fournie avec le Kit Branding (Académie IA).
-- Police : Archivo, servie par Google Fonts, licence SIL Open Font License.
+- Trousseau de clés en 3D, téléphone, dessins et icône : créés pour ce site, avec Claude.
+- Maquettes (Maison Pavot, Garage Rivet, Café Midi Pile) : commerces inventés, pages créées pour ce site, avec Claude.
+- Polices : Geist, Young Serif, Figtree, Bricolage Grotesque et Gabarito, servies par Google Fonts, licence SIL Open Font License.
